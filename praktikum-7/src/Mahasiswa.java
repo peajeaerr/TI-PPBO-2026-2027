@@ -1,30 +1,39 @@
-public class Mahasiswa {
+public class mahasiswa {
     private String nama;
     private String nim;
     private double ipk;
 
-    public Mahasiswa() {
-        nama = "Belum diisi";
-        nim = "-";
-        ipk = 0.0;
-    }
-
-    public Mahasiswa(String nama, String nim, double ipk) {
-        this.nama = nama;
+    public mahasiswa(String nama, String nim, double ipk) {
+        this.nama = nama; //this.nama = atribut, nama = parameter
         this.nim = nim;
         this.ipk = ipk;
+    }
+
+    //constructor default (tanpa parameter)
+    public mahasiswa() {
+        nama = "belum diisi";
+        nim = "-";
+        ipk = 0.0;
     }
 
     public String getNama() {
         return nama;
     }
-
     public String getNim() {
         return nim;
     }
-
     public double getIpk() {
         return ipk;
+    }
+
+    public void tampilkanData() {
+        System.out.println("Nama: " + nama);
+        System.out.println("NIM: " + nim);
+        System.out.println("IPK: " + ipk);
+    }
+
+    public boolean isCumlaude() {
+        return ipk >= 3.5;
     }
 
     public void setIpk(double ipk) {
@@ -33,15 +42,5 @@ public class Mahasiswa {
         } else {
             System.out.println("IPK tidak valid, harus 0.0 - 4.0");
         }
-    }
-
-    public void tampilkanData() {
-        System.out.println("Nama: " + nama);
-        System.out.println("Nim: " + nim);
-        System.out.println("Ipk: " + ipk);
-    }
-
-    public boolean isCumlaude() {
-        return ipk >= 3.5;
     }
 }
