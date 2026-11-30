@@ -1,4 +1,7 @@
-package PACKAGE_NAME;
+public class hewan {
+    protected String nama;
 
-public class Hewan {
+    public void bersuara() {
+        System.out.println("...");
+    }
 }

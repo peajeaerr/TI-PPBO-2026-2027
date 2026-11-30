@@ -1,4 +1,9 @@
-package PACKAGE_NAME;
+public class kendaraan {
+    protected String merek;
+    protected int kecepatanMaks;
 
-public class Kendaraan {
+    public kendaraan(String merek, int kecepatanMaks) {
+        this.merek = merek;
+        this.kecepatanMaks = kecepatanMaks;
+    }
 }

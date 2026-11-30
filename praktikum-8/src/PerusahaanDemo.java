@@ -1,6 +1,6 @@
-public class PerusahaanDemo {
+public class perusahaanDemo {
     public static void main(String[] args) {
-        Manager mgr = new Manager("Budi", "M001", 8000000, 2000000);
-        mgr.tampilkanData(); // method 'warisan' dari Pegawai
+        manager mgr = new manager("budi", "M001", 8000000, 20000000);
+        mgr.tampilkanData(); //method 'warisan' dari pegawai
     }
 }

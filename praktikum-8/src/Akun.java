@@ -1,4 +1,9 @@
-package PACKAGE_NAME;
+public class akun {
+    protected String username;
+    protected double saldo;
 
-public class Akun {
+    public akun(String username, double saldo) {
+        this.username = username;
+        this.saldo = saldo;
+    }
 }

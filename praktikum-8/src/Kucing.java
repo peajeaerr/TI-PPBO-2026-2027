@@ -1,4 +1,3 @@
-package PACKAGE_NAME;
+public class kucing extends hewan{
 
-public class Kucing {
 }

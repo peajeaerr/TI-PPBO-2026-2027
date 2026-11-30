@@ -1,13 +1,16 @@
-public class Manager extends Pegawai {
+public class manager extends pegawai {
     private double tunjanganJabatan;
 
-    // Pastikan baris ini lengkap, jangan sampai terpotong di ujungnya
-    public Manager(String nama, String nip, double gajiPokok, double tunjanganJabatan) {
-        super(nama, nip, gajiPokok); // panggil constructor Pegawai
+    public manager(String nama, String nip, double gajipokok, double tunjanganJabatan) {
+        super(nama, nip, gajipokok); //panggil construktor pegawai
         this.tunjanganJabatan = tunjanganJabatan;
     }
 
+    //getter untuk mengambil tunjangan jabatan
+    public double getTunjanganJabatan() {
+        return tunjanganJabatan;
+    }
     public void tampilkanRingkasan() {
-        System.out.println("Manager: " + nama);
+        System.out.println("Manager: " + nama); //ERROR jika private
     }
 }

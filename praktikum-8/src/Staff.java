@@ -1,8 +1,13 @@
-public class Staff extends Pegawai {
-    private double tunjanganKinerja;
+public class staff extends pegawai {
+    private double tunjangankinerja;
 
-    public Staff(String nama, String nip, double gajiPokok, double tunjanganKinerja) {
-        super(nama, nip, gajiPokok);
-        this.tunjanganKinerja = tunjanganKinerja;
+    public staff(String nama, String nip, double gajipokok, double tunjangankinerja) {
+        super(nama, nip, gajipokok);
+        this.tunjangankinerja = tunjangankinerja;
+    }
+
+    //getter untuk mengambil tunjangan kinerja
+    public double getTunjangankinerja() {
+        return tunjangankinerja;
     }
 }
